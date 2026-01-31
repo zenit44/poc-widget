@@ -1,6 +1,6 @@
 {
   "urls": {
-    "modelsApi": "https://TEMP_DOMAIN/models.json",
+    "modelsApi": "https://poc-widget-theta.vercel.app/models.json",
     "click": "https://google.com"
   },
   "whiteLabel": {},

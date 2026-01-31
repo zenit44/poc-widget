@@ -1,0 +1,9 @@
+{
+  "urls": {
+    "modelsApi": "https://TEMP_DOMAIN/models.json",
+    "click": "https://google.com"
+  },
+  "whiteLabel": {},
+  "features": {},
+  "parameters": {}
+}
